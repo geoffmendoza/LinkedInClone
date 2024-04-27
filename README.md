@@ -5,7 +5,7 @@ This is a complete responsive website clone of LinkedIn made using HTML, CSS, an
 ## Live Demo
 
 You can access the live version of this project [here](https://linkedincloneby1zhann.netlify.app/).
-
+        [here](https://github.com/1zhanN/Linkedin-Clone)
 ## Project Overview
 
 This LinkedIn Clone project is created using HTML, CSS, and JavaScript. It mimics the appearance of LinkedIn, including:
